@@ -1,0 +1,14 @@
+{
+  "name": "leadnest",
+  "version": "0.1.0",
+  "description": "LeadNest - lead tracking for solo Australian real estate agents. Zero external dependencies: uses Node's built-in http server and built-in node:sqlite for storage.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {}
+}
